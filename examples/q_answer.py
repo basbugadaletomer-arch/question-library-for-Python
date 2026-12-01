@@ -5,7 +5,7 @@ def question(query=None, answer=None, a=None,b=None, c=None,d=None,e=None, aname
         print("TypeError: question() takes exactly minimum 3 arguments (0 given, query=None, answer=None, a=None) \nPlease write code screen: q_answer.help('0 given') \nDon't panic, your code has started successfully.")
         Error = True
     elif answer == None:
-        print("TypeError: squestion() takes exactly minimum 3 arguments (1 given, query=", query, ", answer=None, a=None) \nPlease write code screen: q_answer.help('1 given') \nDon't panic, your code has started successfully.")
+        print("TypeError: question() takes exactly minimum 3 arguments (1 given, query=", query, ", answer=None, a=None) \nPlease write code screen: q_answer.help('1 given') \nDon't panic, your code has started successfully.")
         Error = True
     elif a == None:
         print("TypeError: question() takes exactly minimum 3 arguments (2 given, query=", query, ", answer=",answer, ", a=None) \nPlease write code screen: q_answer.help('2 given') \nDon't panic, your code has started successfully.")
